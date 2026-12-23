@@ -1,1 +1,2 @@
-My First Sentence in GitHub i Alter this file..
+My First Sentence in GitHub
+i Alter this file..
